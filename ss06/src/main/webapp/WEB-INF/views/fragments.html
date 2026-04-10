@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+</head>
+<body>
+
+<div th:fragment="header(title)">
+    <h1 th:text="${title}">Default Title</h1>
+    <hr/>
+</div>
+
+<div th:fragment="footer">
+    <hr/>
+    <p>&copy; 2026 Book Store</p>
+</div>
+
+</body>
+</html>
